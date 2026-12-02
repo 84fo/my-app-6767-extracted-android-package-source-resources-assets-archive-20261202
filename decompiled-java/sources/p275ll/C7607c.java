@@ -1,0 +1,23 @@
+package p275ll;
+
+import com.roblox.platform.NoObfuscate;
+import java.util.HashMap;
+import java.util.Map;
+
+/* JADX INFO: renamed from: ll.c */
+/* JADX INFO: loaded from: classes2.dex */
+public class C7607c implements NoObfuscate {
+    public final String conversation_id;
+    public final Map<String, String>[] messages;
+
+    public C7607c(String str, String[] strArr) {
+        this.conversation_id = str;
+        HashMap[] mapArr = new HashMap[strArr.length];
+        for (int i10 = 0; i10 < strArr.length; i10++) {
+            HashMap map = new HashMap();
+            map.put("content", strArr[i10]);
+            mapArr[i10] = map;
+        }
+        this.messages = mapArr;
+    }
+}

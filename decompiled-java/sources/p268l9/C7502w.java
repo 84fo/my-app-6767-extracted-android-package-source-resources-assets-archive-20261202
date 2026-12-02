@@ -1,0 +1,39 @@
+package p268l9;
+
+import android.os.Parcel;
+import android.os.Parcelable;
+import p361p9.C9976b;
+
+/* JADX INFO: renamed from: l9.w */
+/* JADX INFO: loaded from: classes.dex */
+public final class C7502w implements Parcelable.Creator {
+    /* JADX INFO: renamed from: a */
+    public static final C7482c m31237a(Parcel parcel) {
+        int iM39879D = C9976b.m39879D(parcel);
+        boolean zM39896o = false;
+        C7485f c7485f = null;
+        while (parcel.dataPosition() < iM39879D) {
+            int iM39902u = C9976b.m39902u(parcel);
+            int iM39895n = C9976b.m39895n(iM39902u);
+            if (iM39895n == 1) {
+                c7485f = (C7485f) C9976b.m39888g(parcel, iM39902u, C7485f.CREATOR);
+            } else if (iM39895n != 2) {
+                C9976b.m39878C(parcel, iM39902u);
+            } else {
+                zM39896o = C9976b.m39896o(parcel, iM39902u);
+            }
+        }
+        C9976b.m39894m(parcel, iM39879D);
+        return new C7482c(c7485f, zM39896o);
+    }
+
+    @Override // android.os.Parcelable.Creator
+    public final /* bridge */ /* synthetic */ Object createFromParcel(Parcel parcel) {
+        return m31237a(parcel);
+    }
+
+    @Override // android.os.Parcelable.Creator
+    public final /* synthetic */ Object[] newArray(int i10) {
+        return new C7482c[i10];
+    }
+}

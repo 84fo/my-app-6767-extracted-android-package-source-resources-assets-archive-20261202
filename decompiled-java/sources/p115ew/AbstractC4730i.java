@@ -1,0 +1,199 @@
+package p115ew;
+
+import com.github.luben.zstd.BuildConfig;
+import java.io.Closeable;
+import java.util.concurrent.locks.ReentrantLock;
+import org.jetbrains.annotations.NotNull;
+import p638kotlin.Metadata;
+import p638kotlin.Unit;
+import p638kotlin.jvm.internal.Intrinsics;
+
+/* JADX INFO: renamed from: ew.i */
+/* JADX INFO: loaded from: classes2.dex */
+@Metadata(m29991d1 = {"\u0000L\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0010\t\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0002\n\u0002\b\u0002\n\u0002\u0010\u0012\n\u0000\n\u0002\u0010\b\n\u0002\b\u000e\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0006\b&\u0018\u00002\u00060\u0001j\u0002`\u0002:\u0001\u001eB\u000f\u0012\u0006\u0010\u0004\u001a\u00020\u0003¢\u0006\u0004\b\u0005\u0010\u0006J'\u0010\f\u001a\u00020\u00072\u0006\u0010\b\u001a\u00020\u00072\u0006\u0010\n\u001a\u00020\t2\u0006\u0010\u000b\u001a\u00020\u0007H\u0002¢\u0006\u0004\b\f\u0010\rJ\r\u0010\u000e\u001a\u00020\u0007¢\u0006\u0004\b\u000e\u0010\u000fJ\u0017\u0010\u0011\u001a\u00020\u00102\b\b\u0002\u0010\b\u001a\u00020\u0007¢\u0006\u0004\b\u0011\u0010\u0012J\r\u0010\u0014\u001a\u00020\u0013¢\u0006\u0004\b\u0014\u0010\u0015J/\u0010\u001a\u001a\u00020\u00182\u0006\u0010\b\u001a\u00020\u00072\u0006\u0010\u0017\u001a\u00020\u00162\u0006\u0010\u0019\u001a\u00020\u00182\u0006\u0010\u000b\u001a\u00020\u0018H$¢\u0006\u0004\b\u001a\u0010\u001bJ\u000f\u0010\u001c\u001a\u00020\u0007H$¢\u0006\u0004\b\u001c\u0010\u000fJ\u000f\u0010\u001d\u001a\u00020\u0013H$¢\u0006\u0004\b\u001d\u0010\u0015R\u0017\u0010\u0004\u001a\u00020\u00038\u0006¢\u0006\f\n\u0004\b\u001e\u0010\u001f\u001a\u0004\b \u0010!R\u0016\u0010#\u001a\u00020\u00038\u0002@\u0002X\u0082\u000e¢\u0006\u0006\n\u0004\b\"\u0010\u001fR\u0016\u0010&\u001a\u00020\u00188\u0002@\u0002X\u0082\u000e¢\u0006\u0006\n\u0004\b$\u0010%R\u001b\u0010-\u001a\u00060'j\u0002`(8\u0006¢\u0006\f\n\u0004\b)\u0010*\u001a\u0004\b+\u0010,¨\u0006."}, m29992d2 = {"Lew/i;", "Ljava/io/Closeable;", "Lokio/Closeable;", BuildConfig.FLAVOR, "readWrite", "<init>", "(Z)V", BuildConfig.FLAVOR, "fileOffset", "Lew/e;", "sink", "byteCount", "k", "(JLew/e;J)J", "size", "()J", "Lew/l0;", "m", "(J)Lew/l0;", BuildConfig.FLAVOR, "close", "()V", BuildConfig.FLAVOR, "array", BuildConfig.FLAVOR, "arrayOffset", "g", "(J[BII)I", "h", "f", "a", "Z", "getReadWrite", "()Z", "b", "closed", "c", "I", "openStreamCount", "Ljava/util/concurrent/locks/ReentrantLock;", "Lokio/Lock;", "d", "Ljava/util/concurrent/locks/ReentrantLock;", "e", "()Ljava/util/concurrent/locks/ReentrantLock;", "lock", "okio"}, m29993k = 1, m29994mv = {2, 2, 0}, m29996xi = 48)
+public abstract class AbstractC4730i implements Closeable {
+
+    /* JADX INFO: renamed from: a, reason: from kotlin metadata */
+    public final boolean readWrite;
+
+    /* JADX INFO: renamed from: b, reason: from kotlin metadata */
+    public boolean closed;
+
+    /* JADX INFO: renamed from: c, reason: from kotlin metadata */
+    public int openStreamCount;
+
+    /* JADX INFO: renamed from: d, reason: from kotlin metadata */
+    @NotNull
+    public final ReentrantLock lock = C4745p0.m22544b();
+
+    /* JADX INFO: renamed from: ew.i$a */
+    @Metadata(m29991d1 = {"\u00006\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\t\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0002\n\u0002\b\f\n\u0002\u0010\u000b\n\u0002\b\b\b\u0002\u0018\u00002\u00020\u0001B\u0017\u0012\u0006\u0010\u0003\u001a\u00020\u0002\u0012\u0006\u0010\u0005\u001a\u00020\u0004¢\u0006\u0004\b\u0006\u0010\u0007J\u001f\u0010\u000b\u001a\u00020\u00042\u0006\u0010\t\u001a\u00020\b2\u0006\u0010\n\u001a\u00020\u0004H\u0016¢\u0006\u0004\b\u000b\u0010\fJ\u000f\u0010\u000e\u001a\u00020\rH\u0016¢\u0006\u0004\b\u000e\u0010\u000fJ\u000f\u0010\u0011\u001a\u00020\u0010H\u0016¢\u0006\u0004\b\u0011\u0010\u0012R\u0017\u0010\u0003\u001a\u00020\u00028\u0006¢\u0006\f\n\u0004\b\u0013\u0010\u0014\u001a\u0004\b\u0015\u0010\u0016R\"\u0010\u0005\u001a\u00020\u00048\u0006@\u0006X\u0086\u000e¢\u0006\u0012\n\u0004\b\u0017\u0010\u0018\u001a\u0004\b\u0019\u0010\u001a\"\u0004\b\u001b\u0010\u001cR\"\u0010$\u001a\u00020\u001d8\u0006@\u0006X\u0086\u000e¢\u0006\u0012\n\u0004\b\u001e\u0010\u001f\u001a\u0004\b \u0010!\"\u0004\b\"\u0010#¨\u0006%"}, m29992d2 = {"Lew/i$a;", "Lew/l0;", "Lew/i;", "fileHandle", BuildConfig.FLAVOR, "position", "<init>", "(Lew/i;J)V", "Lew/e;", "sink", "byteCount", "f3", "(Lew/e;J)J", "Lew/m0;", "t", "()Lew/m0;", BuildConfig.FLAVOR, "close", "()V", "a", "Lew/i;", "getFileHandle", "()Lew/i;", "b", "J", "getPosition", "()J", "setPosition", "(J)V", BuildConfig.FLAVOR, "c", "Z", "getClosed", "()Z", "setClosed", "(Z)V", "closed", "okio"}, m29993k = 1, m29994mv = {2, 2, 0}, m29996xi = 48)
+    public static final class a implements InterfaceC4737l0 {
+
+        /* JADX INFO: renamed from: a, reason: from kotlin metadata */
+        @NotNull
+        public final AbstractC4730i fileHandle;
+
+        /* JADX INFO: renamed from: b, reason: from kotlin metadata */
+        public long position;
+
+        /* JADX INFO: renamed from: c, reason: from kotlin metadata */
+        public boolean closed;
+
+        public a(@NotNull AbstractC4730i fileHandle, long j10) {
+            Intrinsics.checkNotNullParameter(fileHandle, "fileHandle");
+            this.fileHandle = fileHandle;
+            this.position = j10;
+        }
+
+        @Override // p115ew.InterfaceC4737l0, java.io.Closeable, java.lang.AutoCloseable
+        public void close() {
+            if (this.closed) {
+                return;
+            }
+            this.closed = true;
+            ReentrantLock lock = this.fileHandle.getLock();
+            lock.lock();
+            try {
+                this.fileHandle.openStreamCount--;
+                if (this.fileHandle.openStreamCount == 0 && this.fileHandle.closed) {
+                    Unit unit = Unit.f28062a;
+                    lock.unlock();
+                    this.fileHandle.mo22489f();
+                    return;
+                }
+                lock.unlock();
+            } catch (Throwable th2) {
+                lock.unlock();
+                throw th2;
+            }
+        }
+
+        @Override // p115ew.InterfaceC4737l0
+        /* JADX INFO: renamed from: f3 */
+        public long mo22351f3(@NotNull C4722e sink, long byteCount) {
+            Intrinsics.checkNotNullParameter(sink, "sink");
+            if (this.closed) {
+                throw new IllegalStateException("closed");
+            }
+            long jM22492k = this.fileHandle.m22492k(this.position, sink, byteCount);
+            if (jM22492k != -1) {
+                this.position += jM22492k;
+            }
+            return jM22492k;
+        }
+
+        @Override // p115ew.InterfaceC4737l0
+        @NotNull
+        /* JADX INFO: renamed from: t */
+        public C4739m0 mo22352t() {
+            return C4739m0.f19064e;
+        }
+    }
+
+    public AbstractC4730i(boolean z10) {
+        this.readWrite = z10;
+    }
+
+    @Override // java.io.Closeable, java.lang.AutoCloseable
+    public final void close() {
+        ReentrantLock reentrantLock = this.lock;
+        reentrantLock.lock();
+        try {
+            if (this.closed) {
+                reentrantLock.unlock();
+                return;
+            }
+            this.closed = true;
+            if (this.openStreamCount != 0) {
+                reentrantLock.unlock();
+                return;
+            }
+            Unit unit = Unit.f28062a;
+            reentrantLock.unlock();
+            mo22489f();
+        } catch (Throwable th2) {
+            reentrantLock.unlock();
+            throw th2;
+        }
+    }
+
+    @NotNull
+    /* JADX INFO: renamed from: e, reason: from getter */
+    public final ReentrantLock getLock() {
+        return this.lock;
+    }
+
+    /* JADX INFO: renamed from: f */
+    public abstract void mo22489f();
+
+    /* JADX INFO: renamed from: g */
+    public abstract int mo22490g(long fileOffset, @NotNull byte[] array, int arrayOffset, int byteCount);
+
+    /* JADX INFO: renamed from: h */
+    public abstract long mo22491h();
+
+    /* JADX INFO: renamed from: k */
+    public final long m22492k(long fileOffset, C4722e sink, long byteCount) {
+        if (byteCount < 0) {
+            throw new IllegalArgumentException(("byteCount < 0: " + byteCount).toString());
+        }
+        long j10 = byteCount + fileOffset;
+        long j11 = fileOffset;
+        while (j11 < j10) {
+            C4727g0 c4727g0M22396f0 = sink.m22396f0(1);
+            byte[] bArr = c4727g0M22396f0.data;
+            int i10 = c4727g0M22396f0.limit;
+            int iMo22490g = mo22490g(j11, bArr, i10, (int) Math.min(j10 - j11, 8192 - i10));
+            if (iMo22490g == -1) {
+                if (c4727g0M22396f0.pos == c4727g0M22396f0.limit) {
+                    sink.head = c4727g0M22396f0.m22433b();
+                    C4729h0.m22481b(c4727g0M22396f0);
+                }
+                if (fileOffset != j11) {
+                    break;
+                }
+                return -1L;
+            }
+            c4727g0M22396f0.limit += iMo22490g;
+            long j12 = iMo22490g;
+            j11 += j12;
+            sink.m22390c0(sink.getSize() + j12);
+        }
+        return j11 - fileOffset;
+    }
+
+    @NotNull
+    /* JADX INFO: renamed from: m */
+    public final InterfaceC4737l0 m22493m(long fileOffset) {
+        ReentrantLock reentrantLock = this.lock;
+        reentrantLock.lock();
+        try {
+            if (this.closed) {
+                throw new IllegalStateException("closed");
+            }
+            this.openStreamCount++;
+            reentrantLock.unlock();
+            return new a(this, fileOffset);
+        } catch (Throwable th2) {
+            reentrantLock.unlock();
+            throw th2;
+        }
+    }
+
+    public final long size() {
+        ReentrantLock reentrantLock = this.lock;
+        reentrantLock.lock();
+        try {
+            if (this.closed) {
+                throw new IllegalStateException("closed");
+            }
+            Unit unit = Unit.f28062a;
+            reentrantLock.unlock();
+            return mo22491h();
+        } catch (Throwable th2) {
+            reentrantLock.unlock();
+            throw th2;
+        }
+    }
+}

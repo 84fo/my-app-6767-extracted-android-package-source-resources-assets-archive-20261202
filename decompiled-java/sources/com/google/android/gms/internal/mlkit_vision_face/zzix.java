@@ -1,0 +1,138 @@
+package com.google.android.gms.internal.mlkit_vision_face;
+
+import p477uf.InterfaceC11687a;
+import p477uf.InterfaceC11688b;
+
+/* JADX INFO: loaded from: classes.dex */
+public final class zzix implements InterfaceC11687a {
+    public static final InterfaceC11687a zza = new zzix();
+
+    private zzix() {
+    }
+
+    @Override // p477uf.InterfaceC11687a
+    public final void configure(InterfaceC11688b interfaceC11688b) {
+        interfaceC11688b.registerEncoder(zzkw.class, zzgq.zza);
+        interfaceC11688b.registerEncoder(zzmv.class, zzip.zza);
+        interfaceC11688b.registerEncoder(zzkx.class, zzgr.zza);
+        interfaceC11688b.registerEncoder(zzla.class, zzgt.zza);
+        interfaceC11688b.registerEncoder(zzky.class, zzgs.zza);
+        interfaceC11688b.registerEncoder(zzkz.class, zzgu.zza);
+        interfaceC11688b.registerEncoder(zzjr.class, zzfz.zza);
+        interfaceC11688b.registerEncoder(zzjq.class, zzfy.zza);
+        interfaceC11688b.registerEncoder(zzkl.class, zzgj.zza);
+        interfaceC11688b.registerEncoder(zzmp.class, zzih.zza);
+        interfaceC11688b.registerEncoder(zzjp.class, zzfx.zza);
+        interfaceC11688b.registerEncoder(zzjo.class, zzfw.zza);
+        interfaceC11688b.registerEncoder(zzll.class, zzhf.zza);
+        interfaceC11688b.registerEncoder(zznn.class, zzgf.zza);
+        interfaceC11688b.registerEncoder(zzkh.class, zzgh.zza);
+        interfaceC11688b.registerEncoder(zzkd.class, zzge.zza);
+        interfaceC11688b.registerEncoder(zzlo.class, zzhg.zza);
+        interfaceC11688b.registerEncoder(zzmm.class, zzie.zza);
+        interfaceC11688b.registerEncoder(zzmn.class, zzif.zza);
+        interfaceC11688b.registerEncoder(zzml.class, zzid.zza);
+        interfaceC11688b.registerEncoder(zzle.class, zzha.zza);
+        interfaceC11688b.registerEncoder(zznm.class, zzfg.zza);
+        interfaceC11688b.registerEncoder(zzlf.class, zzhb.zza);
+        interfaceC11688b.registerEncoder(zzlp.class, zzhh.zza);
+        interfaceC11688b.registerEncoder(zzls.class, zzhk.zza);
+        interfaceC11688b.registerEncoder(zzlr.class, zzhj.zza);
+        interfaceC11688b.registerEncoder(zzlq.class, zzhi.zza);
+        interfaceC11688b.registerEncoder(zzlx.class, zzhp.zza);
+        interfaceC11688b.registerEncoder(zzly.class, zzhq.zza);
+        interfaceC11688b.registerEncoder(zzma.class, zzhs.zza);
+        interfaceC11688b.registerEncoder(zzlz.class, zzhr.zza);
+        interfaceC11688b.registerEncoder(zzld.class, zzgz.zza);
+        interfaceC11688b.registerEncoder(zzmb.class, zzht.zza);
+        interfaceC11688b.registerEncoder(zzmc.class, zzhu.zza);
+        interfaceC11688b.registerEncoder(zzmd.class, zzhv.zza);
+        interfaceC11688b.registerEncoder(zzme.class, zzhw.zza);
+        interfaceC11688b.registerEncoder(zzmk.class, zzib.zza);
+        interfaceC11688b.registerEncoder(zzmj.class, zzic.zza);
+        interfaceC11688b.registerEncoder(zzlw.class, zzhl.zza);
+        interfaceC11688b.registerEncoder(zzkp.class, zzgo.zza);
+        interfaceC11688b.registerEncoder(zzlu.class, zzhn.zza);
+        interfaceC11688b.registerEncoder(zzlt.class, zzhm.zza);
+        interfaceC11688b.registerEncoder(zzlv.class, zzho.zza);
+        interfaceC11688b.registerEncoder(zzmo.class, zzig.zza);
+        interfaceC11688b.registerEncoder(zzmz.class, zzit.zza);
+        interfaceC11688b.registerEncoder(zzjd.class, zzfl.zza);
+        interfaceC11688b.registerEncoder(zzjb.class, zzfj.zza);
+        interfaceC11688b.registerEncoder(zzja.class, zzfi.zza);
+        interfaceC11688b.registerEncoder(zzjc.class, zzfk.zza);
+        interfaceC11688b.registerEncoder(zzjf.class, zzfn.zza);
+        interfaceC11688b.registerEncoder(zzje.class, zzfm.zza);
+        interfaceC11688b.registerEncoder(zzjg.class, zzfo.zza);
+        interfaceC11688b.registerEncoder(zzjh.class, zzfp.zza);
+        interfaceC11688b.registerEncoder(zzji.class, zzfq.zza);
+        interfaceC11688b.registerEncoder(zzjj.class, zzfr.zza);
+        interfaceC11688b.registerEncoder(zzjk.class, zzfs.zza);
+        interfaceC11688b.registerEncoder(zzec.class, zzfc.zza);
+        interfaceC11688b.registerEncoder(zzee.class, zzfe.zza);
+        interfaceC11688b.registerEncoder(zzed.class, zzfd.zza);
+        interfaceC11688b.registerEncoder(zzkn.class, zzgm.zza);
+        interfaceC11688b.registerEncoder(zzjs.class, zzga.zza);
+        interfaceC11688b.registerEncoder(zzdd.class, zzeg.zza);
+        interfaceC11688b.registerEncoder(zzdc.class, zzeh.zza);
+        interfaceC11688b.registerEncoder(zzjv.class, zzgc.zza);
+        interfaceC11688b.registerEncoder(zzdf.class, zzei.zza);
+        interfaceC11688b.registerEncoder(zzde.class, zzej.zza);
+        interfaceC11688b.registerEncoder(zzdp.class, zzeo.zza);
+        interfaceC11688b.registerEncoder(zzdn.class, zzep.zza);
+        interfaceC11688b.registerEncoder(zzdh.class, zzek.zza);
+        interfaceC11688b.registerEncoder(zzdg.class, zzel.zza);
+        interfaceC11688b.registerEncoder(zzdr.class, zzeq.zza);
+        interfaceC11688b.registerEncoder(zzdq.class, zzer.zza);
+        interfaceC11688b.registerEncoder(zzdt.class, zzes.zza);
+        interfaceC11688b.registerEncoder(zzds.class, zzet.zza);
+        interfaceC11688b.registerEncoder(zzeb.class, zzfa.zza);
+        interfaceC11688b.registerEncoder(zzea.class, zzfb.zza);
+        interfaceC11688b.registerEncoder(zzdv.class, zzeu.zza);
+        interfaceC11688b.registerEncoder(zzdu.class, zzev.zza);
+        interfaceC11688b.registerEncoder(zzdx.class, zzew.zza);
+        interfaceC11688b.registerEncoder(zzdw.class, zzex.zza);
+        interfaceC11688b.registerEncoder(zznh.class, zzik.zza);
+        interfaceC11688b.registerEncoder(zzna.class, zzgb.zza);
+        interfaceC11688b.registerEncoder(zzne.class, zzgy.zza);
+        interfaceC11688b.registerEncoder(zznd.class, zzgx.zza);
+        interfaceC11688b.registerEncoder(zznb.class, zzgg.zza);
+        interfaceC11688b.registerEncoder(zzng.class, zzij.zza);
+        interfaceC11688b.registerEncoder(zznf.class, zzii.zza);
+        interfaceC11688b.registerEncoder(zzni.class, zzil.zza);
+        interfaceC11688b.registerEncoder(zznc.class, zzgk.zza);
+        interfaceC11688b.registerEncoder(zznl.class, zziv.zza);
+        interfaceC11688b.registerEncoder(zznk.class, zziw.zza);
+        interfaceC11688b.registerEncoder(zznj.class, zziu.zza);
+        interfaceC11688b.registerEncoder(zzmq.class, zzim.zza);
+        interfaceC11688b.registerEncoder(zzkm.class, zzgl.zza);
+        interfaceC11688b.registerEncoder(zzkq.class, zzgp.zza);
+        interfaceC11688b.registerEncoder(zziz.class, zzfh.zza);
+        interfaceC11688b.registerEncoder(zzki.class, zzgi.zza);
+        interfaceC11688b.registerEncoder(zzko.class, zzgn.zza);
+        interfaceC11688b.registerEncoder(zzjw.class, zzgd.zza);
+        interfaceC11688b.registerEncoder(zzlc.class, zzgw.zza);
+        interfaceC11688b.registerEncoder(zzlb.class, zzgv.zza);
+        interfaceC11688b.registerEncoder(zzdb.class, zzef.zza);
+        interfaceC11688b.registerEncoder(zzmw.class, zziq.zza);
+        interfaceC11688b.registerEncoder(zzmy.class, zzis.zza);
+        interfaceC11688b.registerEncoder(zzmx.class, zzir.zza);
+        interfaceC11688b.registerEncoder(zziy.class, zzff.zza);
+        interfaceC11688b.registerEncoder(zzjn.class, zzfv.zza);
+        interfaceC11688b.registerEncoder(zzjm.class, zzfu.zza);
+        interfaceC11688b.registerEncoder(zzjl.class, zzft.zza);
+        interfaceC11688b.registerEncoder(zzlg.class, zzhc.zza);
+        interfaceC11688b.registerEncoder(zzli.class, zzhe.zza);
+        interfaceC11688b.registerEncoder(zzlh.class, zzhd.zza);
+        interfaceC11688b.registerEncoder(zzdj.class, zzem.zza);
+        interfaceC11688b.registerEncoder(zzdi.class, zzen.zza);
+        interfaceC11688b.registerEncoder(zzmf.class, zzhx.zza);
+        interfaceC11688b.registerEncoder(zzmi.class, zzia.zza);
+        interfaceC11688b.registerEncoder(zzmg.class, zzhy.zza);
+        interfaceC11688b.registerEncoder(zzmh.class, zzhz.zza);
+        interfaceC11688b.registerEncoder(zzdz.class, zzey.zza);
+        interfaceC11688b.registerEncoder(zzdy.class, zzez.zza);
+        interfaceC11688b.registerEncoder(zzms.class, zzio.zza);
+        interfaceC11688b.registerEncoder(zzmr.class, zzin.zza);
+    }
+}

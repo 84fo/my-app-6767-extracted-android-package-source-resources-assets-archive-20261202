@@ -1,0 +1,9 @@
+package com.google.android.gms.internal.mlkit_vision_face;
+
+import android.os.IInterface;
+import p617z9.InterfaceC13762a;
+
+/* JADX INFO: loaded from: classes.dex */
+public interface zzm extends IInterface {
+    zzj zzd(InterfaceC13762a interfaceC13762a, zzh zzhVar);
+}

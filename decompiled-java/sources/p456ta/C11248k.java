@@ -1,0 +1,98 @@
+package p456ta;
+
+import android.os.Bundle;
+import android.os.Parcel;
+import android.os.Parcelable;
+import android.os.ResultReceiver;
+import androidx.annotation.NonNull;
+import com.appsflyer.sdk_base.referrer.Payload;
+import com.github.luben.zstd.BuildConfig;
+import org.jetbrains.annotations.NotNull;
+import org.jetbrains.annotations.Nullable;
+import p361p9.AbstractC9975a;
+import p638kotlin.Metadata;
+import p638kotlin.jvm.internal.Intrinsics;
+
+/* JADX INFO: renamed from: ta.k */
+/* JADX INFO: loaded from: classes.dex */
+@Metadata(m29991d1 = {"\u0000<\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u0002\n\u0002\b\u0004\n\u0002\u0010\u000b\n\u0002\b\u0016\b\u0007\u0018\u0000 ,2\u00020\u0001:\u0001-B\u0011\b\u0017\u0012\u0006\u0010\u0003\u001a\u00020\u0002¢\u0006\u0004\b\u0004\u0010\u0005BK\b\u0007\u0012\b\b\u0001\u0010\u0007\u001a\u00020\u0006\u0012\b\b\u0001\u0010\b\u001a\u00020\u0002\u0012\b\b\u0001\u0010\t\u001a\u00020\u0002\u0012\n\b\u0003\u0010\n\u001a\u0004\u0018\u00010\u0006\u0012\n\b\u0003\u0010\u000b\u001a\u0004\u0018\u00010\u0006\u0012\n\b\u0003\u0010\r\u001a\u0004\u0018\u00010\f¢\u0006\u0004\b\u0004\u0010\u000eJ\u001f\u0010\u0014\u001a\u00020\u00132\u0006\u0010\u0010\u001a\u00020\u000f2\u0006\u0010\u0012\u001a\u00020\u0011H\u0016¢\u0006\u0004\b\u0014\u0010\u0015J\u000f\u0010\u0016\u001a\u00020\u0002H\u0007¢\u0006\u0004\b\u0016\u0010\u0017J\u000f\u0010\u0019\u001a\u00020\u0018H\u0007¢\u0006\u0004\b\u0019\u0010\u001aR\u001a\u0010\u0007\u001a\u00020\u00068\u0006X\u0087\u0004¢\u0006\f\n\u0004\b\u001b\u0010\u001c\u001a\u0004\b\u001d\u0010\u001eR\u001a\u0010\b\u001a\u00020\u00028\u0006X\u0087\u0004¢\u0006\f\n\u0004\b\u001f\u0010 \u001a\u0004\b!\u0010\u0017R\u001a\u0010\t\u001a\u00020\u00028\u0006X\u0087\u0004¢\u0006\f\n\u0004\b\"\u0010 \u001a\u0004\b#\u0010\u0017R\u001c\u0010\n\u001a\u0004\u0018\u00010\u00068\u0006X\u0087\u0004¢\u0006\f\n\u0004\b$\u0010\u001c\u001a\u0004\b%\u0010\u001eR\u001c\u0010\u000b\u001a\u0004\u0018\u00010\u00068\u0006X\u0087\u0004¢\u0006\f\n\u0004\b&\u0010\u001c\u001a\u0004\b'\u0010\u001eR\u001c\u0010\r\u001a\u0004\u0018\u00010\f8\u0006X\u0087\u0004¢\u0006\f\n\u0004\b(\u0010)\u001a\u0004\b*\u0010+¨\u0006."}, m29992d2 = {"Lta/k;", "Lp9/a;", "Landroid/os/Bundle;", "bundle", "<init>", "(Landroid/os/Bundle;)V", BuildConfig.FLAVOR, Payload.TYPE, "credentialData", "candidateQueryData", "origin", "requestJson", "Landroid/os/ResultReceiver;", "resultReceiver", "(Ljava/lang/String;Landroid/os/Bundle;Landroid/os/Bundle;Ljava/lang/String;Ljava/lang/String;Landroid/os/ResultReceiver;)V", "Landroid/os/Parcel;", "dest", BuildConfig.FLAVOR, "flags", BuildConfig.FLAVOR, "writeToParcel", "(Landroid/os/Parcel;I)V", "toBundle", "()Landroid/os/Bundle;", BuildConfig.FLAVOR, "isConditionalRequest", "()Z", "f", "Ljava/lang/String;", "F3", "()Ljava/lang/String;", "g", "Landroid/os/Bundle;", "B3", "h", "A3", "i", "C3", "j", "D3", "k", "Landroid/os/ResultReceiver;", "E3", "()Landroid/os/ResultReceiver;", "l", "a", "java.com.google.android.gmscore.integ.client.identity_credentials_identity_credentials"}, m29993k = 1, m29994mv = {2, 1, 0}, m29996xi = 48)
+public final class C11248k extends AbstractC9975a {
+
+    /* JADX INFO: renamed from: f, reason: from kotlin metadata */
+    @NotNull
+    public final String type;
+
+    /* JADX INFO: renamed from: g, reason: from kotlin metadata */
+    @NotNull
+    public final Bundle credentialData;
+
+    /* JADX INFO: renamed from: h, reason: from kotlin metadata */
+    @NotNull
+    public final Bundle candidateQueryData;
+
+    /* JADX INFO: renamed from: i, reason: from kotlin metadata */
+    @Nullable
+    public final String origin;
+
+    /* JADX INFO: renamed from: j, reason: from kotlin metadata */
+    @Nullable
+    public final String requestJson;
+
+    /* JADX INFO: renamed from: k, reason: from kotlin metadata */
+    @Nullable
+    public final ResultReceiver resultReceiver;
+
+    @NotNull
+    public static final Parcelable.Creator<C11248k> CREATOR = new C11250l();
+
+    public C11248k(@NonNull String type, @NonNull Bundle credentialData, @NonNull Bundle candidateQueryData, @Nullable String str, @Nullable String str2, @Nullable ResultReceiver resultReceiver) {
+        Intrinsics.checkNotNullParameter(type, "type");
+        Intrinsics.checkNotNullParameter(credentialData, "credentialData");
+        Intrinsics.checkNotNullParameter(candidateQueryData, "candidateQueryData");
+        this.type = type;
+        this.credentialData = credentialData;
+        this.candidateQueryData = candidateQueryData;
+        this.origin = str;
+        this.requestJson = str2;
+        this.resultReceiver = resultReceiver;
+    }
+
+    @NotNull
+    /* JADX INFO: renamed from: A3, reason: from getter */
+    public final Bundle getCandidateQueryData() {
+        return this.candidateQueryData;
+    }
+
+    @NotNull
+    /* JADX INFO: renamed from: B3, reason: from getter */
+    public final Bundle getCredentialData() {
+        return this.credentialData;
+    }
+
+    /* JADX INFO: renamed from: C3, reason: from getter */
+    public final String getOrigin() {
+        return this.origin;
+    }
+
+    /* JADX INFO: renamed from: D3, reason: from getter */
+    public final String getRequestJson() {
+        return this.requestJson;
+    }
+
+    /* JADX INFO: renamed from: E3, reason: from getter */
+    public final ResultReceiver getResultReceiver() {
+        return this.resultReceiver;
+    }
+
+    @NotNull
+    /* JADX INFO: renamed from: F3, reason: from getter */
+    public final String getType() {
+        return this.type;
+    }
+
+    @Override // android.os.Parcelable
+    public void writeToParcel(@NonNull Parcel dest, int flags) {
+        Intrinsics.checkNotNullParameter(dest, "dest");
+        C11250l.m44191c(this, dest, flags);
+    }
+}
